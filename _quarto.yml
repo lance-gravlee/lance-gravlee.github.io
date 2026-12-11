@@ -1,0 +1,40 @@
+project:
+  type: website
+  output-dir: _site
+  resources:
+    - files/
+  render:
+    - "*.md"
+    - "!cv.md"
+    - "!data/papers.md"
+    - "!README.md"
+
+website:
+  title: "Clarence (Lance) Gravlee"
+  description: "Clarence C. (Lance) Gravlee, anthropologist: publications, research materials, and teaching on racism and health and on systematic methods for studying culture."
+  navbar:
+    title: "CLARENCE (LANCE) GRAVLEE"
+    right:
+      - href: about.md
+        text: About
+      - href: research.md
+        text: Research
+      - href: data.md
+        text: Data & Materials
+      - href: teaching.md
+        text: Teaching
+  page-footer:
+    left: "Clarence C. (Lance) Gravlee"
+    center: "[Contact](/contact.md) · [ORCID](https://orcid.org/0000-0002-0913-2320) · [Google Scholar](https://scholar.google.com/citations?user=yeAwZhIAAAAJ&hl=en) · [LinkedIn](https://www.linkedin.com/in/lancegravlee) · [CV](/files/Gravlee-CV.pdf)"
+    right: "Built with [Quarto](https://quarto.org)"
+
+format:
+  html:
+    theme:
+      light: [cosmo, gravlee.scss]
+      dark: [cosmo, gravlee.scss, gravlee-dark.scss]
+    respect-user-color-scheme: true
+    toc: false
+    anchor-sections: false
+    filters:
+      - pic-links.lua

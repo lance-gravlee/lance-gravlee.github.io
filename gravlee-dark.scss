@@ -1,0 +1,23 @@
+/*-- scss:defaults --*/
+$body-bg: #161615;
+$body-color: #e8e6df;
+$link-color: #6cc5b8;
+$primary: #3fa396;
+$navbar-bg: #0d0d0c;
+$navbar-fg: #f2f0ea;
+$navbar-hl: #7fd3c7;
+$footer-bg: #161615;
+$footer-fg: #a3a19a;
+/*-- scss:rules --*/
+.navbar, .routes, .pubs h2, .pub { border-color: rgba(255,255,255,.12) !important; }
+.hero .alias, .hero figcaption, .note, .theme figcaption { color:#a3a19a; }
+.research h2 { border-color: rgba(255,255,255,.12) !important; }
+.routes img { background:#22221f; }
+.pub.feature img, .routes .contain img { background:#f4f3ef; }
+
+.contact-form input, .contact-form textarea { border-color: rgba(255,255,255,.3); }
+.cf-status.bad { color:#f08a8a; }
+.cards, .project h2, .back, .teaching h2 { border-color: rgba(255,255,255,.12) !important; }
+.card img { background:#22221f; }
+.project-row + .project-row { border-color: rgba(255,255,255,.12) !important; }
+.project blockquote { color:#c9c6bd; }

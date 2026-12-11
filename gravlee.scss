@@ -1,0 +1,179 @@
+/*-- scss:defaults --*/
+// Carries over the Squarespace site's look: Garamond body, spaced-caps sans for navigation, teal accent, white space.
+@import url('https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Montserrat:wght@500;600&display=swap');
+$teal: #2f8f84;
+$ink: #222220;
+$body-bg: #ffffff !default;
+$body-color: $ink !default;
+$link-color: $teal !default;
+$primary: $teal !default;
+$font-family-serif: "EB Garamond", Garamond, Georgia, serif;
+$font-family-sans-serif: $font-family-serif;
+$headings-font-family: $font-family-serif;
+$headings-font-weight: 500;
+$font-size-root: 19px;
+$line-height-base: 1.6;
+$navbar-bg: #222220 !default;
+$navbar-fg: #f2f0ea !default;
+$navbar-hl: #7fd3c7 !default;
+$footer-bg: #ffffff !default;
+$footer-fg: #6b6b66 !default;
+
+/*-- scss:rules --*/
+.navbar { border-bottom: 0; }
+.navbar-brand .navbar-title, .navbar .nav-link {
+  font-family: "Montserrat", system-ui, sans-serif; font-size: .7rem; letter-spacing: .18em; text-transform: uppercase; }
+.navbar-brand .navbar-title { font-size: .8rem; font-weight: 600; letter-spacing: .22em; }
+a { text-decoration: none; } a:hover { text-decoration: underline; text-underline-offset: 3px; }
+h1, h2, h3 { text-wrap: balance; }
+.btn-pill { display:inline-block; font-family:"Montserrat",sans-serif; font-size:.68rem; letter-spacing:.16em; text-transform:uppercase;
+  padding:.85rem 1.6rem; border-radius:999px; background:$teal; color:#fff !important; margin:.3rem .5rem .3rem 0; text-decoration:none !important; }
+.btn-pill.ghost { background:transparent; color:$teal !important; box-shadow: inset 0 0 0 1.5px $teal; }
+
+/* Home */
+.hero { display:grid; grid-template-columns: minmax(0,3fr) minmax(0,2fr); gap: clamp(1.5rem,4vw,4rem); align-items:center; margin: clamp(1rem,4vw,3.5rem) 0 2.5rem; }
+.hero h1 { font-size: clamp(2rem,4vw,3.4rem); white-space:nowrap; line-height:1.02; margin:0 0 .8rem; font-weight:500; }
+.hero .alias { font-style: italic; color:#6b6b66; margin:0 0 1.4rem; }
+.hero .lede { font-size:1.35rem; line-height:1.35; margin-bottom:1rem; }
+.hero figure, .hero p:has(img) { margin:0; }
+.hero img { width:100%; aspect-ratio: 4/3; object-fit:cover; border-radius:2px; }
+.hero figcaption { font-size:.8rem; color:#6b6b66; margin-top:.4rem; }
+.routes { display:grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: clamp(1rem,3vw,2.5rem); border-top:1px solid rgba(0,0,0,.1); padding-top: 2.5rem; margin-top:1rem; }
+.routes img { width:100%; aspect-ratio: 3/2; object-fit:cover; background:#f4f3ef; margin-bottom:.8rem; }
+.routes .contain img { object-fit: contain; padding:.5rem; }
+.routes h3 { font-family:"Montserrat",sans-serif; font-size:.72rem; letter-spacing:.18em; text-transform:uppercase; margin:.2rem 0 .5rem; }
+.routes p { font-size:1rem; line-height:1.45; }
+.note { font-size:.85rem; color:#6b6b66; border-left:2px solid $teal; padding-left:.8rem; margin:2.5rem 0 0; }
+
+/* About */
+.about { display:grid; grid-template-columns: minmax(0,1fr) minmax(0,2fr); gap: clamp(1.5rem,4vw,4rem); align-items:start; margin-top:1rem; }
+.about img { width:100%; border-radius:2px; }
+.about .words p { font-size:1.08rem; line-height:1.6; max-width:40rem; }
+@media (max-width: 767.98px) { .about { grid-template-columns: minmax(0,1fr); } .about .pic { max-width:18rem; } }
+
+/* Contact */
+.contact { max-width: 40rem; }
+.contact > p { font-size:1.08rem; line-height:1.6; }
+.contact-form { display:grid; gap:1rem; margin-top:1.5rem; }
+.contact-form .row.two { display:grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap:1rem; }
+.contact-form label { display:grid; gap:.35rem; font-family:"Montserrat",sans-serif; font-size:.72rem; letter-spacing:.14em; text-transform:uppercase; }
+.contact-form input, .contact-form textarea { font: inherit; font-family: inherit; font-size:16px; letter-spacing:normal; text-transform:none; padding:.65rem .75rem; border:1px solid rgba(0,0,0,.25); border-radius:2px; background:transparent; color:inherit; min-height:44px; }
+.contact-form input:focus, .contact-form textarea:focus { outline:2px solid $teal; outline-offset:1px; }
+.contact-form .req { color:$teal; }
+.contact-form .hp { position:absolute; left:-9999px; }
+.contact-form button { justify-self:start; border:0; cursor:pointer; }
+.contact-form button:disabled { opacity:.6; cursor:wait; }
+.cf-status { min-height:1.5em; margin:0; }
+.cf-status.bad { color:#a33; }
+@media (max-width: 600px) { .contact-form .row.two { grid-template-columns: minmax(0,1fr); } .navbar-brand .navbar-title { font-size:.8rem; letter-spacing:.12em; } }
+
+/* Data & Materials, Teaching */
+/* Headings get no rule beneath; a rule above each section closes the one before (as on the old site). */
+#quarto-content h2, main h2 { border-bottom: 0 !important; padding-bottom: 0; }
+.materials .intro, .teaching .intro, .public .intro { display:block; font-size:1.2rem; line-height:1.5; max-width:44rem; margin-bottom:1.5rem; }
+.cards { display:grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 2.5rem clamp(1.5rem,4vw,3rem); border-top:1px solid rgba(0,0,0,.1); padding-top:2.5rem; }
+.card { background:transparent; border:0; }
+.card img { width:100%; aspect-ratio:3/2; object-fit:cover; background:#f4f3ef; margin-bottom:.8rem; border-radius:2px; }
+.card.contain img { object-fit:contain; background:#fff; }
+.card .tile { display:flex; align-items:center; justify-content:center; width:100%; aspect-ratio:3/2; background:$teal; color:#fff; font-size:1.8rem; font-style:italic; margin-bottom:.8rem; border-radius:2px; }
+.card h3 { font-family:"Montserrat",sans-serif; font-size:.72rem; letter-spacing:.18em; text-transform:uppercase; line-height:1.6; margin:.2rem 0 .5rem; }
+.card p { font-size:1rem; line-height:1.45; margin:0; }
+.project { max-width:44rem; }
+.project > p { font-size:1.05rem; line-height:1.6; }
+.project h2 { font-size:1.4rem; margin:2.2rem 0 .8rem; padding-top:1.8rem; border-top:1px solid rgba(0,0,0,.1); }
+.project ul { padding-left:1.1rem; } .project li { margin-bottom:.45rem; line-height:1.45; }
+.project .btn-pill { margin:.4rem 0 .4rem; }
+.project .thumb { float:right; width:min(18rem,40%); margin:.3rem 0 1rem 2rem; }
+.project .thumb img { width:100%; border-radius:2px; }
+.project .thumb figcaption, .project .thumb .figure-caption { font-size:.8rem; color:#6b6b66; margin-top:.4rem; }
+.project h2 { clear:both; }
+.back { display:inline-block; margin-top:2.5rem; padding-top:1.2rem; border-top:1px solid rgba(0,0,0,.1); width:100%; font-family:"Montserrat",sans-serif; font-size:.68rem; letter-spacing:.16em; text-transform:uppercase; }
+.back::before { content:"← "; }
+.teaching h2 { margin-top:2.6rem; padding-top:2rem; border-top:1px solid rgba(0,0,0,.1); }
+.teaching h3 { font-family:"Montserrat",sans-serif; font-size:.72rem; letter-spacing:.18em; text-transform:uppercase; margin:1rem 0 .6rem; }
+.teaching ul { padding-left:1.1rem; } .teaching li { margin-bottom:.4rem; line-height:1.45; }
+.teaching .cols .cols h3 { margin-top:0; }
+.cols { display:grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: clamp(1rem,4vw,3rem); }
+@media (max-width: 767.98px) { .cols, .cards { grid-template-columns: minmax(0,1fr); } }
+@media (max-width: 600px) { .project .thumb { float:none; width:100%; max-width:22rem; margin:0 0 1rem; } }
+
+/* Data & Materials list (single column, like the old site) */
+.projects { margin-top:.5rem; }
+.project-row { display:grid; grid-template-columns: minmax(0,5fr) minmax(0,6fr); gap: clamp(1.5rem,4vw,3rem); align-items:start; padding:2.5rem 0; }
+.project-row + .project-row { border-top:1px solid rgba(0,0,0,.1); }
+.project-row .pic img { width:100%; border-radius:2px; background:#fff; }
+.project-row .pic figcaption, .project-row .pic .figure-caption { font-size:.8rem; line-height:1.4; color:#6b6b66; margin-top:.5rem; }
+.project-row h2 { font-size:1.6rem; margin:0 0 .8rem; padding:0; border:0 !important; }
+.project-row h2 a { color:inherit; text-decoration:none; }
+.project-row h2 a:hover { color:$teal; }
+.project-row .words p { font-size:1.02rem; line-height:1.6; }
+.quote-row { display:grid; grid-template-columns: minmax(0,1fr) auto; gap:2rem; align-items:center; margin:2rem 0; }
+.quote-row blockquote { margin:0; }
+.quote-row figure, .quote-row p:has(img), .quote-row .quarto-figure { margin:0; width:9rem; }
+.quote-row figcaption, .quote-row .figure-caption { font-size:.75rem; line-height:1.35; color:#6b6b66; margin-top:.4rem; }
+.quote-row img.portrait, .quote-row img { width:9rem; height:auto; border-radius:2px; }
+@media (max-width: 600px) { .quote-row { grid-template-columns: minmax(0,1fr); } .quote-row img { width:8rem; } }
+.project blockquote { border-left:2px solid $teal; padding-left:1rem; margin:2rem 0; font-style:italic; color:#4a4a46; }
+@media (max-width: 767.98px) { .project-row { grid-template-columns: minmax(0,1fr); } }
+
+/* Publications */
+.pubs h2 { font-size:1.6rem; margin-top:2.6rem; padding-top:2rem; border-top:1px solid rgba(0,0,0,.1); }
+.pubs .intro { font-size:1.15rem; max-width: 42rem; }
+.pub { display:grid; grid-template-columns: minmax(0,1fr) auto; gap:.3rem 1.5rem; padding:.9rem 0; border-bottom:1px solid rgba(0,0,0,.06); }
+.pub p { margin:0; }
+.pub .links { grid-column: 1; font-family:"Montserrat",sans-serif; font-size:.62rem; letter-spacing:.14em; text-transform:uppercase; }
+.pub .links a { margin-right:1rem; }
+.pub.feature { grid-template-columns: minmax(0,1fr) minmax(0,16rem); }
+.pub.feature img { grid-row: 1 / span 2; grid-column: 2; width:100%; background:#fff; border:1px solid rgba(0,0,0,.08); padding:.3rem; }
+h1.title { font-weight:500; font-size: clamp(2.2rem,4vw,3rem); }
+.jump p { display:flex; flex-wrap:wrap; gap:1.4rem; margin:0; }
+.jump { font-family:"Montserrat",sans-serif; font-size:.65rem; letter-spacing:.16em; text-transform:uppercase; display:flex; flex-wrap:wrap; gap:1.2rem; margin:1rem 0 0; }
+
+
+/* Research */
+.areas ul { list-style:none; padding:0; margin:.4rem 0 1.4rem; }
+.areas li { font-size:1.2rem; line-height:1.3; padding:.45rem 0 .45rem 1rem; border-left:2px solid $teal; margin-bottom:.35rem; }
+.areas li a { color: inherit; }
+.areas li a:hover { color:$teal; }
+.routes h3 a { color: inherit; }
+.research .intro { font-size:1.15rem; max-width: 44rem; }
+.research h2 { font-size:1.6rem; margin-top:2.8rem; padding-top:2rem; border-top:1px solid rgba(0,0,0,.1); }
+.theme { display:grid; grid-template-columns: minmax(0,3fr) minmax(0,2fr); gap: 2rem; align-items:start; margin-top:1rem; }
+.theme.solo { grid-template-columns: minmax(0,1fr); max-width: 44rem; }
+.theme .figure p, .theme figure { margin:0; }
+.theme img { width:100%; border:1px solid rgba(0,0,0,.08); background:#fff; }
+.theme figcaption { font-size:.8rem; color:#6b6b66; margin-top:.4rem; }
+.keypubs ul { list-style:none; padding:0; margin: 1.2rem 0 0; }
+.keypubs li { padding:.55rem 0 .55rem 1rem; border-left:2px solid rgba(47,143,132,.35); margin-bottom:.5rem; font-size:.95rem; line-height:1.45; }
+.keypubs li a, .all li a { font-family:"Montserrat",sans-serif; font-size:.6rem; letter-spacing:.14em; text-transform:uppercase; }
+.profiles { font-size:1rem; margin:.8rem 0 1rem; }
+details.all summary { cursor:pointer; font-family:"Montserrat",sans-serif; font-size:.7rem; letter-spacing:.16em; text-transform:uppercase; color:$teal; padding:.6rem 0; }
+details.all ul { padding-left:1.1rem; font-size:.92rem; line-height:1.45; }
+details.all li { margin-bottom:.35rem; }
+details.all p { margin:.55rem 0; padding-left:1.5em; text-indent:-1.5em; font-size:.92rem; line-height:1.45; }
+details.all h3 { font-family:"Montserrat",sans-serif; font-size:.72rem; letter-spacing:.16em; text-transform:uppercase; margin:2rem 0 .6rem; }
+details.all ul { margin-top:0; }
+@media (max-width: 760px) { .theme { grid-template-columns: minmax(0,1fr); } }
+
+@media (max-width: 760px) {
+  .hero, .routes { grid-template-columns: minmax(0,1fr); }
+  .hero h1 { white-space: normal; }
+  .hero .pic { order:-1; }
+  .pub.feature { grid-template-columns: minmax(0,1fr); }
+  .pub.feature img { grid-row:auto; grid-column:1; max-width: 22rem; }
+}
+
+// Talks and public writing (archive page)
+.public h2 { margin-top: 2.25rem; }
+.public p { max-width: 44rem; }
+
+// Phones: the full name wraps to two lines beside the menu, theme, and search icons
+@media (max-width: 767.98px) {
+  .navbar > .navbar-container { flex-wrap: wrap; }
+  .navbar .navbar-collapse { flex-basis: 100%; order: 10; }
+  .navbar-brand-container { max-width: none !important; flex: 1 1 0; min-width: 0; }
+  .quarto-navbar-tools, #quarto-search { flex: 0 0 auto; }
+  .navbar-brand { overflow: visible; text-overflow: clip; white-space: normal; margin-right: 0; }
+  .navbar-brand .navbar-title { white-space: normal; display: inline-block; text-align: center; line-height: 1.35; font-size: .72rem; letter-spacing: .14em; }
+}
+@media (max-width: 359.98px) { .navbar-brand .navbar-title { font-size: .66rem; letter-spacing: .08em; } }

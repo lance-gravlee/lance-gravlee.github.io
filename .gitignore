@@ -1,0 +1,14 @@
+# Build output (GitHub builds the site itself)
+_site/
+.quarto/
+.DS_Store
+
+# Working notes and unused files: keep out of the public repo
+_README.md
+cv.md
+data/papers.md
+img/cockpit-window-original.jpg
+img/cockpit-window.jpg
+img/heat.jpg
+img/food-stores-cover.jpg
+img/syndemic.jpg
