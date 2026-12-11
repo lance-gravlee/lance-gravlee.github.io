@@ -20,7 +20,7 @@ From 1998 to 2024, my research primarily examined how racism shapes health, espe
 [Research](research.md){.btn-pill} [Data & Materials](data.md){.btn-pill .ghost}
 :::
 
-::: {.pic}
+::: {.pic link="about.md"}
 ![](img/pilot.jpg){fig-alt="Lance Gravlee in uniform, smiling and leaning out of an airliner's open cockpit window."}
 :::
 :::
