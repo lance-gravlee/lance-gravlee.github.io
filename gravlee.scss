@@ -109,6 +109,9 @@ h1, h2, h3 { text-wrap: balance; }
 .project-row .words p { font-size:1.02rem; line-height:1.6; }
 .quote-row { display:grid; grid-template-columns: minmax(0,1fr) auto; gap:2rem; align-items:center; margin:2rem 0; }
 .quote-row blockquote { margin:0; }
+.quote-row blockquote p { font-size:1.45rem; line-height:1.4; }
+.quote-row blockquote p:last-child { font-size:1rem; font-style:normal; margin-top:1rem; margin-bottom:0; }
+@media (max-width: 600px) { .quote-row blockquote p { font-size:1.2rem; } }
 .quote-row figure, .quote-row p:has(img), .quote-row .quarto-figure { margin:0; width:9rem; }
 .quote-row figcaption, .quote-row .figure-caption { font-size:.75rem; line-height:1.35; color:#6b6b66; margin-top:.4rem; }
 .quote-row img.portrait, .quote-row img { width:9rem; height:auto; border-radius:2px; }
