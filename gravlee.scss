@@ -183,3 +183,13 @@ details.all ul { margin-top:0; }
   .navbar-brand .navbar-title { white-space: normal; display: inline-block; text-align: center; line-height: 1.35; font-size: .72rem; letter-spacing: .14em; }
 }
 @media (max-width: 359.98px) { .navbar-brand .navbar-title { font-size: .66rem; letter-spacing: .08em; } }
+
+// Phones: make each home card read as one unit
+@media (max-width: 767.98px) {
+  .routes { gap: 0; padding-top: 0; }
+  .routes > div { padding: 2.25rem 0 2rem; border-top: 1px solid rgba(0,0,0,.12); }
+  .routes > div:first-child { border-top: 0; padding-top: 2rem; }
+  .routes > div > p:first-child, .routes img { margin-bottom: .35rem; }
+  .routes h3 { margin-top: 0; }
+  .routes > div > p:last-child { margin-bottom: 0; }
+}

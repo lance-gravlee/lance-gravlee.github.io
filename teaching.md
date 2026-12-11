@@ -33,7 +33,7 @@ title: "Teaching"
 
 ## Field schools and professional training
 
-- **HEAT Ethnographic Field School** (2012–2017). Director of an NSF-funded summer program in ethnographic methods for graduate students, run in partnership with the Health Equity Alliance of Tallahassee.
+- **HEAT Ethnographic Field School** (2012–2017). Co-director (with Sarah M. Szurek, Ph.D.) of an NSF-funded summer program in ethnographic methods for graduate students, run in partnership with the Health Equity Alliance of Tallahassee.
 - **Systematic Methods for Analyzing Qualitative Data** (2005–2011). A five-day intensive course funded by the National Science Foundation, co-taught with Gery Ryan and Amber Wutich.
 - **Cultural Anthropology Methods Program (CAMP)** (2021–2023). Instructor in NSF-funded training for doctoral students in anthropology.
 - **Introduction to Text Analysis** (2007–2013). One-day workshops at the annual meetings of the American Anthropological Association and the Society for Applied Anthropology.
@@ -60,6 +60,7 @@ title: "Teaching"
 - Dalila D'Ingeo, Ph.D.
 - Brittany O. Derenoncourt, Ph.D., MFA
 - Suzanne M. Grieb, Ph.D., MSPH
+- Douglas A. Monroe, Ph.D.
 - Alan F. Schultz, Ph.D., MPH
 - Jessica-Jean Stonecipher, Ph.D.
 - Brian P. Tyler, Ph.D.
