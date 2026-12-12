@@ -38,3 +38,4 @@ format:
     anchor-sections: false
     filters:
       - pic-links.lua
+    include-after-body: goatcounter.html
