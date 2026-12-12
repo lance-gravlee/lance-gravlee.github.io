@@ -44,7 +44,7 @@ Franz Boas's immigrant data, Marvin Harris's standardized faces, and other resea
 ![](img/group.jpg){fig-alt="Students and community partners from the HEAT ethnographic field school standing together outdoors."}
 
 ### [Teaching](teaching.md)
-Courses in research design, ethnographic methods, cultural domain analysis, race and racism, medical anthropology, and aeromobilities.
+Courses in research design, ethnographic methods, cognitive anthropology, race and racism, medical anthropology, and aeromobilities.
 :::
 :::
 
