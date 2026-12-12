@@ -17,7 +17,9 @@ Harris's methods were state-of-the-art in the 1960s, but significant development
 
 I used the facial drawings in [Puerto Rico](https://doi.org/10.1353/sof.2005.0033) to understand consensus and variation in the cultural model of color in the southeastern part of the island. Since then, Lauren Gulbas used the images in Venezuela and H. J. François Dengah and colleagues replicated Harris's work in Brazil. If you use the images in your teaching or research, I'd appreciate your [letting me know](../contact.md).
 
-[Download images](https://www.dropbox.com/s/v64gr685mntlxoe/AllFaces.zip?dl=0){.btn-pill}
+[Download images](https://doi.org/10.5281/zenodo.25134686){.btn-pill}
+
+The 72 faces are archived at Zenodo as 300-dpi TIFF files under a [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) license. To cite them: Harris, Marvin, and Clarence C. Gravlee. 2026. Marvin Harris's Standardized Faces (digital copies). Zenodo. <https://doi.org/10.5281/zenodo.25134686>
 
 ## Related publications
 
