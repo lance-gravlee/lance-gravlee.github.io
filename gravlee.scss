@@ -1,9 +1,9 @@
 /*-- scss:defaults --*/
 // Carries over the Squarespace site's look: Garamond body, spaced-caps sans for navigation, teal accent, white space.
 @import url('https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Montserrat:wght@500;600&display=swap');
-$teal: #2f8f84;
+$teal: #1f6b64;
 $ink: #222220;
-$body-bg: #ffffff !default;
+$body-bg: #f4f6f8 !default;
 $body-color: $ink !default;
 $link-color: $teal !default;
 $primary: $teal !default;
@@ -13,11 +13,11 @@ $headings-font-family: $font-family-serif;
 $headings-font-weight: 500;
 $font-size-root: 19px;
 $line-height-base: 1.6;
-$navbar-bg: #222220 !default;
+$navbar-bg: #1d2b3a !default;
 $navbar-fg: #f2f0ea !default;
 $navbar-hl: #7fd3c7 !default;
-$footer-bg: #ffffff !default;
-$footer-fg: #6b6b66 !default;
+$footer-bg: #1d2b3a !default;
+$footer-fg: #f2f0ea !default;
 
 /*-- scss:rules --*/
 .navbar { border-bottom: 0; }
@@ -193,3 +193,12 @@ details.all ul { margin-top:0; }
   .routes h3 { margin-top: 0; }
   .routes > div > p:last-child { margin-bottom: 0; }
 }
+
+// Palette (2026-12): light-blue home band, cool neutral page, navy menu bar and footer
+$sky: #e5ebf0;
+.nav-footer { border-top: 0; }
+.nav-footer a { color: $navbar-fg; }
+.nav-footer a:hover { color: $navbar-hl; }
+.hero { background:$sky; box-shadow: 0 0 0 100vmax $sky; clip-path: inset(0 -100vmax); margin-top:0; margin-bottom:0; padding: clamp(2rem,5vw,3.5rem) 0; }
+#quarto-content > main.content:has(.hero) { margin-top:0; padding-top:0; }
+.hero ~ .routes { border-top:0; }

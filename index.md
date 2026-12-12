@@ -1,6 +1,6 @@
 ---
 title: "Lance Gravlee, Ph.D."
-pagetitle: "Clarence C. (Lance) Gravlee"
+pagetitle: "Clarence (Lance) Gravlee"
 page-layout: full
 title-block-banner: false
 ---
